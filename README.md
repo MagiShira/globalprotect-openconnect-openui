@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 3.x of the upstream broke this; I am working to get this project functional again. My primary device these days is also now a MacBook; so part of the time that is going into making this work again is creating a port for macOS and potentially Windows.
+
 # GP OpenUI
 An open-source graphical front-end for the [GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) CLI tools, supporting password and SSO (SAML) authentication.
 
